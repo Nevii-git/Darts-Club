@@ -45,3 +45,13 @@ Archive reconstruite à partir des sources distribuées et du dernier pack V1.4.
 
 ## V1.4.2
 Killer : tirage unique et vies 3/5/7. Challenge : cible imposée par le joueur précédent, 5/10/15/20 tours, Bull et répétitions facultatifs, égalités partagées. BOT : six niveaux et trois variantes adaptatives. L'adaptation utilise les dix dernières parties du même mode pour X01 et Challenge ; les autres modes utilisent un profil de départ. Interface : accueil, catégories et navigation masquée en jeu. Compilation Android à vérifier localement. Gradle Wrapper à récupérer du projet existant.
+
+## Captures d’écran — V1.4.2
+
+| Accueil | Modes de jeu |
+| :---: | :---: |
+| <img src="screenshots/01-accueil.png" width="350" alt="Accueil de Darts Club"> | <img src="screenshots/02-modes.png" width="350" alt="Modes de jeu"> |
+
+| Partie de 501 | Statistiques individuelles |
+| :---: | :---: |
+| <img src="screenshots/03-501.png" width="350" alt="501 et suggestion de finition"> | <img src="screenshots/04-statistiques.png" width="350" alt="Ratios de victoire"> |
