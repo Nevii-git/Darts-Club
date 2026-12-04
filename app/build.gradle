@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'fr.dartsclub.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'fr.dartsclub.app'
+        minSdk 23
+        targetSdk 34
+        versionCode 15
+        versionName '1.4.2'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
